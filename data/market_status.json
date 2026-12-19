@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "market_open": true,
-  "reason": "Regular trading day (live NSE calendar)",
-  "checked_at": "2026-12-18 21:45 IST"
+  "date": "2026-12-19",
+  "market_open": false,
+  "reason": "Weekend",
+  "checked_at": "2026-12-19 20:59 IST"
 }
