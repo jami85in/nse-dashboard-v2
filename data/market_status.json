@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "market_open": true,
-  "reason": "Regular trading day (live NSE calendar)",
-  "checked_at": "2026-12-24 22:46 IST"
+  "date": "2026-12-25",
+  "market_open": false,
+  "reason": "NSE holiday (live NSE calendar): Christmas",
+  "checked_at": "2026-12-25 22:44 IST"
 }
